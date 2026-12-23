@@ -513,3 +513,295 @@ body {
   background: #153d30;
   transform: scale(1.05);
 }
+
+/* =================================
+   FULL RESPONSIVE DESIGN
+================================= */
+
+/* Prevent horizontal scrolling */
+html {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* HERO SECTION */
+.christmas-home {
+  width: 100%;
+  min-height: 100svh;
+  padding: 60px 20px;
+}
+
+.hero {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+.hero h1 {
+  overflow-wrap: break-word;
+}
+
+#open-surprise {
+  min-height: 48px;
+  max-width: 100%;
+}
+
+/* COUNTDOWN */
+.countdown-section {
+  padding: clamp(55px, 9vw, 100px) 20px;
+}
+
+.countdown-container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.countdown-box {
+  flex: 1 1 120px;
+  max-width: 150px;
+  min-width: 0;
+}
+
+/* PHOTO GALLERY */
+.memories-section {
+  padding: clamp(55px, 9vw, 100px) 20px;
+}
+
+.gallery-container {
+  width: 100%;
+  max-width: 1100px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 3vw, 30px);
+}
+
+.polaroid {
+  min-width: 0;
+}
+
+.polaroid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+}
+
+/* PHOTO LIGHTBOX */
+.lightbox {
+  padding: 60px 15px 25px;
+  padding-bottom: max(25px, env(safe-area-inset-bottom));
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 70svh;
+  border-width: 7px;
+  border-bottom-width: 35px;
+}
+
+#lightbox-caption {
+  max-width: 95%;
+  font-size: clamp(16px, 4vw, 22px);
+  overflow-wrap: break-word;
+}
+
+.close-lightbox {
+  top: 10px;
+  right: 18px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* LOVE LETTER */
+.letter-modal {
+  padding: 12px;
+  padding-top: max(12px, env(safe-area-inset-top));
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.letter-card {
+  width: 100%;
+  max-width: 600px;
+  max-height: 90svh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: clamp(25px, 5vw, 45px);
+}
+
+#love-letter-text {
+  font-size: clamp(13px, 3.5vw, 15px);
+  overflow-wrap: break-word;
+}
+
+.letter-card h2 {
+  font-size: clamp(23px, 5vw, 32px);
+}
+
+.letter-close {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* MUSIC BUTTON */
+.music-toggle {
+  bottom: max(15px, env(safe-area-inset-bottom));
+  right: max(15px, env(safe-area-inset-right));
+  max-width: calc(100% - 30px);
+  min-height: 44px;
+  padding: 11px 17px;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+  .gallery-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 650px;
+  }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+  .christmas-home {
+    padding: 50px 18px;
+  }
+
+  .welcome-text {
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+  }
+
+  .hero h1 {
+    font-size: clamp(35px, 10vw, 52px);
+    line-height: 1.15;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    line-height: 1.8;
+    padding: 0 5px;
+  }
+
+  #open-surprise {
+    padding: 14px 22px;
+    font-size: 12px;
+  }
+
+  .countdown-section {
+    padding: 60px 15px;
+  }
+
+  .countdown-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 350px;
+  }
+
+  .countdown-box {
+    width: 100%;
+    max-width: none;
+    padding: 20px 10px;
+  }
+
+  .countdown-box span {
+    font-size: clamp(27px, 8vw, 38px);
+  }
+
+  .countdown-box small {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .memories-section {
+    padding: 60px 18px;
+  }
+
+  .gallery-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 35px;
+  }
+
+  .polaroid {
+    padding: 8px 8px 18px;
+  }
+
+  .polaroid p {
+    font-size: 12px;
+    margin-top: 12px;
+  }
+
+  .lightbox img {
+    max-width: 100%;
+    max-height: 65svh;
+  }
+
+  .letter-card {
+    padding: 35px 20px 25px;
+  }
+
+  .letter-envelope {
+    font-size: 42px;
+  }
+
+  .letter-card h2 {
+    margin: 12px 0 20px;
+  }
+
+  #love-letter-text {
+    line-height: 1.8;
+  }
+
+  .music-toggle {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 360px) {
+  .gallery-container {
+    grid-template-columns: 1fr;
+    max-width: 260px;
+  }
+
+  .countdown-container {
+    gap: 9px;
+  }
+
+  .countdown-box {
+    padding: 16px 7px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .letter-card {
+    padding: 32px 15px 22px;
+  }
+}
+
+/* Reduce animations for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

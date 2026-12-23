@@ -91,7 +91,7 @@ document.querySelector('#app').innerHTML = `
             src="/images/958083155_1235788485439485_355346527634001895_n.png"
             alt="A special memory"
           >
-          <p>Peace sign geng HAHAHA</p>
+          <p>Peace sign geng HAHAHA♡</p>
         </div>
 
         <div class="polaroid">
@@ -209,7 +209,7 @@ Someday, I hope to see you wearing that nurse uniform and achieving all your dre
 
 Shinggg, I want you to remember it's okay to take a break and rest when you need to. okay???
 
-I may have nothing to offer, but I can spoile you with food HAHAHA. You can request anything you want, and I will do my best to cook it for you. I want to see you happy and satisfied langgg.
+I may have nothing to offer, but I can spoil you with food HAHAHA. You can request anything you want, and I will do my best to cook it for you. I want to see you happy and satisfied langgg.
 
 I may be hard headed somtimes, pero gahi jd kog ulo bisag unsaon HAHAHA pasensya. 
 
@@ -217,9 +217,9 @@ I promise I'll look after myself , but I want you to look after yourself too. Ok
 
 If you feel sad or lonely, remember naa ang BH ni GAB didto ta mag saba-saba og mangaon og lami. Ikaw lang palit og sprite HAHAHA.
 
-I know it feels to random nga mag send-send ko nimo ani, but I just want to than you for everything. 
+I know it feels too random nga mag send-send ko nimo ani, but I just want to than you for everything. 
 
-Novemebr 25, 2026. I never expect you will surprise me together with GAB and CAT. It am so very happy that day. It is my first time to be surprised in my birthday even though 25 pa. 
+Novemebr 25, 2026. I never expect you will surprise me together with GAB and CAT. It am so very happy that day. It was my first time to be surprised in my birthday even though 25 pa. 
 
 Also, keep fighitng, langgg haaa. Ang mo give up e unfriend. HAHAHA
 
