@@ -207,25 +207,29 @@ I hope you never forget how precious you are to me. I am so proud of you and eve
 
 Someday, I hope to see you wearing that nurse uniform and achieving all your dreams.
 
-Shinggg, I want you to remember it's okay to take a break and rest when you need to. okay???
+Shinggg, I want you to remember that it's okay to take a break and rest when you need to. Okay???
 
-I may have nothing to offer, but I can spoil you with food HAHAHA. You can request anything you want, and I will do my best to cook it for you. I want to see you happy and satisfied langgg.
+I may have nothing to offer, but I can spoil you with food HAHAHA. You can request anything you want, and I will do my best to cook it for you. I want to see you happy and satisfied.
 
-I may be hard headed somtimes, pero gahi jd kog ulo bisag unsaon HAHAHA pasensya. 
+I may be hard-headed sometimes, pero gahi jd kog ulo bisag unsaon HAHAHA. Pasensya.
 
-I promise I'll look after myself , but I want you to look after yourself too. Okay???
+I promise I'll look after myself, but I want you to look after yourself too. Okay???
 
-If you feel sad or lonely, remember naa ang BH ni GAB didto ta mag saba-saba og mangaon og lami. Ikaw lang palit og sprite HAHAHA.
+Also, Shing, don't feel pressured, okay? No need to reciprocate, okay??? Unsaon ko manang reciproacte kong ikaw mismo walay freedom, All I do is shinggg is a little way you can escape bisag gamay lang. I just want to make you happy langgg in my own way. I just want to see you smile langgg.
 
-I know it feels too random nga mag send-send ko nimo ani, but I just want to than you for everything. 
+You have silent battles nga dili nimo gina-saba, so please let me do things my own way to make you happy langgg. All feelings are valid, and I will always be here to listen, always. Okayyyyy???
 
-Novemebr 25, 2026. I never expect you will surprise me together with GAB and CAT. It am so very happy that day. It was my first time to be surprised in my birthday even though 25 pa. 
+If you feel sad or lonely, remember naa ang BH ni GAB. Didto ta mag-saba-saba og mangaon og lami. Ikaw lang palit og Sprite HAHAHA.
 
-Also, keep fighitng, langgg haaa. Ang mo give up e unfriend. HAHAHA
+I know it feels too random nga mag-send-send ko nimo ani, but I just want to thank you for everything.
 
-Thank you for your life, Shinggg. I am so grateful to have you in my life. Thank you for sunshine thank you for rain. JAHAHAAHAHAH 
+November 25, 2026. I never expected you to surprise me together with GAB and CAT. I was so very happy that day. It was my first time being surprised on my birthday, even though 25 pa. 
 
-Thank you for everything, langgg. 
+Also, keep fighting, langgg haaa. Ang mo-give up, i-unfriend. HAHAHA.
+
+Thank you for your life, Shinggg. I am so grateful to have you in my life. Thank you for sunshine, thank you for rain. JAHAHAHAHAHA.
+
+Thank you for everything, langgg.
 
 Thank you for being you.
 
